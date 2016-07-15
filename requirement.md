@@ -20,15 +20,16 @@
 	wifi:
 	1) 建立测试模型
 	2) 分析测试结果
-	* 选用wifi
+	* 选用wifi, adb模式将手机上端口映射到pc端,无法从手机上发起连接到pc,只能由pc连接到手机, 和设计场景不符.故不选用adb方案.
 
 2.RPC协议
 
 	支持:python android ios
 	1)google protocol buffer
 	2)序列化json. xml
-	* 基于 https://en.wikipedia.org/wiki/JSON-RPC 分别用Java和Python实现Encoder和Decoder . 
-	* 定义特殊的标记,表示Json数据结束.
+        选用Json-RPC方案,初期实现成本较低. 后期有更高要求时可更换协议实现方案.
+	* 基于 https://en.wikipedia.org/wiki/JSON-RPC 用Java和Python实现Android端和PC端的Encoder和Decoder . 
+	* 定义\n表示Json数据结束, 因此Json数据内部的\n需要转译.
 
 3.Driver
 
