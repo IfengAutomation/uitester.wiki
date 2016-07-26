@@ -13,5 +13,9 @@
 [Install python3](install_py_on_osx)
 
 
-### 2. Install QT5.7
+### 2. Install QT 5.7
+
+Download and install [QT](https://www.qt.io/download-open-source/)
+
+### 3. Install PyQt5
     
