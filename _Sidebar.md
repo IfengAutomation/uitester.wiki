@@ -1,2 +1,3 @@
 - [Home](home)
-- [Doc](dev_documentation)
+- [Keywords](kw_api)
+- [Dev Doc](dev_documentation)
