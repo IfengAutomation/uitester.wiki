@@ -1,6 +1,6 @@
 | keyword |arguments|description|proxy api|
 | ------- | :--------: | -------------- | ------- |
-|Start App|String package name|Start the mobile application.|com.ifeng.at.testagent.driver.methodImpl.StartMainActivity|
+|Start App|String package name|Start the mobile application.|StartMainActivity|
 |Finish App|null|Close the phone application.|FinishActivity|
 |Get View|String id|Returns a View matching the specified resource id.|GetView|
 |Click On Text|String text|Clicks a View or WebElement displaying the specified text. |ClickOnText|
