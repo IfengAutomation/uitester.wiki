@@ -3,7 +3,7 @@ Welcome to the uitester wiki!
 
 User Guide
 
-[KeyWords API](kw_api)
+[Keywords API](kw_api)
 
 [Requirement](requirement)
 
