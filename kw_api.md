@@ -1,7 +1,7 @@
 | keyword |arguments|description|proxy api|
 | ------- | :--------: | -------------- | ------- |
 |Start App|String package name|Start the mobile application.|StartMainActivity|
-|Finish App|null|Close the phone application.|FinishActivity|
+|Finish App|null|Close the mobile application.|FinishActivity|
 |Get View|String id|Returns a View matching the specified resource id.|GetView|
 |Click On Text|String text|Clicks a View or WebElement displaying the specified text. |ClickOnText|
 |Enter Text|String varName,String text|Enters text in the specified EditText.|EnterText|
