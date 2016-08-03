@@ -58,7 +58,7 @@
 	json编辑器(无功能)
 	代理也是用关键字+表格
 	
-[用户场景分析](case_user_scenario)
+[用户场景分析](case_usage_scenarios)
 
 7.Report
 
