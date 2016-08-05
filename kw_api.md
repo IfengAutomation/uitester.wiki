@@ -6,3 +6,5 @@
 |Click On Text|String text|Clicks a View or WebElement displaying the specified text. |ClickOnText|
 |Enter Text|String varName,String text|Enters text in the specified EditText.|EnterText|
 |Wait For Text|String text|Waits for the specified text to appear. Default timeout is 20 seconds.|WaitForText|
+|Click On View|String view|Clicks a View or WebElement.|ClickOnView|
+|Switch To Tab|String view, String index|Switch to tab in the specified view and index.|SwitchToTab|
