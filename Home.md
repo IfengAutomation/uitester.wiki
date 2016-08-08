@@ -5,7 +5,7 @@ Welcome to the uitester wiki!
 
 - [Keywords API](kw_api)
 
-- [Requirement](requirement)
+- [Product Requirement](requirement)
 
 - [Develop Documentation](dev_documentation)
 
