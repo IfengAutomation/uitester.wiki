@@ -19,6 +19,10 @@ Download and install [QT](https://www.qt.io/download-open-source/)
 
 ### 3. Install PyQt5
 
+- pip
+  
+  pip install pyqt5
+
 - Windows
 
   Download and install [binary package](https://sourceforge.net/projects/pyqt/files/PyQt5/PyQt-5.6/)
