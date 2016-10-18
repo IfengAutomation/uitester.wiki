@@ -1,3 +1,32 @@
+# 1.UI
+
+### 1.用例管理
+
+* button bar
+* tag
+* search
+* case
+
+### 2.用例编辑
+
+* case name
+* tag
+* edit case
+* edit data
+* debug run
+
+### 3.执行测试
+
+* run
+
+### 4.报告管理
+
+### 5.配置
+
+
+# 2.
+
+
 ##测试框架功能点##
 
 * UI Driver: 用于驱动UI组件
