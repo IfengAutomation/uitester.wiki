@@ -17,7 +17,7 @@
 
 ### 3.执行测试
 
-* run
+* [run](https://github.com/IfengAutomation/uitester/wiki/Case-Run)
 
 ### 4.报告管理
 
