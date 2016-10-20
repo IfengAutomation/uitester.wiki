@@ -9,9 +9,9 @@
 
 ### 2.用例编辑
 
-* case name
+* add case
+* [edit case](https://github.com/IfengAutomation/uitester/wiki/Edit-Case)
 * [tag](https://github.com/IfengAutomation/uitester/wiki/Add-Tag-To-Case)
-* edit case
 * [edit data](https://github.com/IfengAutomation/uitester/wiki/Edit-Data)
 * [debug run](https://github.com/IfengAutomation/uitester/wiki/Debug-Run)
 
