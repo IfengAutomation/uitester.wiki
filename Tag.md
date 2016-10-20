@@ -1,0 +1,13 @@
+##1、新建Tag：
+用户：测试人员  
+功能描述: 新建标识  
+操作流程：  
+1、在Tag 展示栏的上方，点击‘+’按钮,软件弹出Add Tag 窗口  
+2、在Add Tag 窗口中输入 Tag Name  
+3、在Add Tag 窗口中输入Tag Description   
+4、点击’SAVE’按钮,提示‘tag insert success’即代表成功。  
+5、在Add Tag 窗口可继续更改内容，重复3步骤  
+操作步骤图：  
+![](https://github.com/IfengAutomation/uitester/blob/master/wiki/images/case_manager/add_tag.png)  
+注意事项：  
+1、在Add Tag窗口填写信息时，Tag Name、Tag Description 必须都要填写
