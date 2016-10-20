@@ -9,7 +9,7 @@
 
 ### 2.用例编辑
 
-* add case
+* [add case](https://github.com/IfengAutomation/uitester/wiki/Add-Case)
 * [edit case](https://github.com/IfengAutomation/uitester/wiki/Edit-Case)
 * [tag](https://github.com/IfengAutomation/uitester/wiki/Add-Tag-To-Case)
 * [edit data](https://github.com/IfengAutomation/uitester/wiki/Edit-Data)
