@@ -11,3 +11,17 @@
 ![](https://github.com/IfengAutomation/uitester/blob/master/wiki/images/case_manager/add_tag.png)  
 注意事项：  
 1、在Add Tag窗口填写信息时，Tag Name、Tag Description 必须都要填写
+##2、修改Tag：
+用户：测试人员  
+功能描述：修改标识  
+操作流程：  
+1、点击要修改的标签  
+2、点击修改按钮（铅笔图标）,软件弹出Add Tag窗口  
+3、修改Tag Name  
+4、修改Tag Description  
+5、点击’SAVE’按钮,提示‘tag updata success’即代表成功。  
+6、在Add Tag 窗口可继续更改内容，重复3-5步骤  
+操作步骤图：  
+![](https://github.com/IfengAutomation/uitester/blob/master/wiki/images/case_manager/modify_tag.png)   
+注意事项：  
+1、在Add Tag窗口修改信息时，Tag Name、Tag Description 不可为空
