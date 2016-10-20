@@ -4,7 +4,7 @@
 
 * button bar 
 * [tag](https://github.com/IfengAutomation/uitester/wiki/Tag)
-* search
+* [search](https://github.com/IfengAutomation/uitester/wiki/Case-Search)
 *  [case](https://github.com/IfengAutomation/uitester/wiki/Case)
 
 ### 2.用例编辑
