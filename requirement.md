@@ -12,7 +12,7 @@
 * case name
 * tag
 * edit case
-* [edit data](https://github.com/IfengAutomation/uitester/wiki/Edit-Data/_edit)
+* [edit data](https://github.com/IfengAutomation/uitester/wiki/Edit-Data)
 * debug run
 
 ### 3.执行测试
