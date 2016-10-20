@@ -2,8 +2,8 @@
 
 ### 1.用例管理
 
-* button bar
-* tag
+* button bar 
+* [tag](https://github.com/IfengAutomation/uitester/wiki/Tag)
 * search
 * case
 
