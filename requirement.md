@@ -2,10 +2,10 @@
 
 ### 1.用例管理
 
-* button bar 
 * [tag](https://github.com/IfengAutomation/uitester/wiki/Tag)
-* [search](https://github.com/IfengAutomation/uitester/wiki/Case-Search)
 *  [case](https://github.com/IfengAutomation/uitester/wiki/Case)
+* [search](https://github.com/IfengAutomation/uitester/wiki/Case-Search)
+* [import/export data](https://github.com/IfengAutomation/uitester/wiki/case_usage_scenarios)
 
 ### 2.用例编辑
 
