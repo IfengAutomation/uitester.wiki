@@ -9,6 +9,6 @@
        Data Editor 窗口输入数据，点击关闭，数据将显示在对应的表格中  
 4、右击第一行表格可选择删除一列  
 测试步骤如下：  
-![](https://github.com/IfengAutomation/uitester/blob/master/wiki/images/case_manager/edit_data_1.png)    
+![](https://github.com/IfengAutomation/uitester/blob/master/wiki/images/case_editor/edit_data_1.png)    
 
-![](https://github.com/IfengAutomation/uitester/blob/master/wiki/images/case_manager/edit_data_2.png)    
+![](https://github.com/IfengAutomation/uitester/blob/master/wiki/images/case_editor/edit_data_2.png)    
