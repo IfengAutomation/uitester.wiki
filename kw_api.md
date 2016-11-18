@@ -23,8 +23,8 @@
 
   点击指定id的view
 
-    click_id "some_view_id" “index”      
-   注：“index”   不写默认为“0”
+    click_id "some_view_id" “index”        
+   注：“index”   不写默认为“0”   
 
 #### click_text
 
