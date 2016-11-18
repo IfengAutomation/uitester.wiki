@@ -73,10 +73,19 @@
 
 ### 1) 通用
 
+####import
+引入关键字包
+
+		import ifeng_video
+####start_video
+启动
+
+    start_video 
 ####switch_tab
 切换底部Tab
 
     switch_tab "我的"  
+
 ####check_current_page
 检查当前页为page_name   
 
