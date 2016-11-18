@@ -16,7 +16,7 @@
 检查数据之间的关系 ：
 		check_relation "arg1", "agr2", "relation"
 #### check_view_none 
-检查view不存在 ：
+检查view不存在 ： 
 		check_view_none "some_view_id"
 #### check_view_not_none 
 检查view存在 ：
