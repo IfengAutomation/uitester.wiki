@@ -41,11 +41,11 @@
   根据Id获取指定view
 
     get_view  "some_view_id" as $some_view
-#### get_text
+#### get_view_text
 
   根据Id获取text
 
-    get_view  "some_view_id" as $some_view_text
+    get_view_text "some_view_id" as $some_view_text
 ##### get_textview_line_count
 检查textview 行数
 
