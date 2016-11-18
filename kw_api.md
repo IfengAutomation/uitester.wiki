@@ -75,7 +75,7 @@
     check_current_page “page_name”    
     注：player_type:we_media or video_player or topic_player or live or pic_player or local_player
 
- #### <3> set_video_state  
+#### <3> set_video_state  
 设置播放页视频状态
 
 		set_video_state "player_type" "state"
