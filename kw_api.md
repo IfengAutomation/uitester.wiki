@@ -46,7 +46,10 @@
   根据Id获取text
 
     get_view  "some_view_id" as $some_view_text
+##### get_textview_line_count
+检查textview 行数
 
+		get_textview_line_count "some_view_id" as  line_count
 
 #### sleep
 
@@ -78,24 +81,24 @@
 检查当前页为page_name   
 
     check_current_page “page_name”    
-    注：player_type:we_media or video_player or topic_player or live or pic_player or local_player
+    注：player_type:自媒体、点播底页、专栏播放底页 、直播底页、大图频道、缓存播放页   
 
 #### <3> set_video_state  
 设置播放页视频状态
 
-		set_video_state "player_type" "state"
+		set_video_state  "state" "index" 或set_video_state  "state"   
 		注：设置播放页视频状态（点播底页、专栏播放底页、大图横屏、缓存播放）
-		player_type: video_player or topic_player or live or pic_player or local_player
-           state: play or pause
+		 state: play or pause 
+		 index 默认为0
 ####<4> get_current_progress
 获取视频播放进度
 
-		get_current_progress "player_type" "index" as progress
+		get_current_progress  "index" as progress 或 get_current_progress as progress  
 		注：index 默认为0
 ####<5> check_video_state 
 检测视频状态
 
-		check_video_state "player_type", "state"
+		check_video_state  "state"
 ####<6> get_view_child_count
 获取view子节点数量
 
@@ -124,31 +127,27 @@
 
     back_reopen / back_reopen 2
 
-### 3-1) 首页
+### 3) 首页
 
-#### <1> switch_channel
+#### switch_channel
 
 切换频道
 
     switch_channel "精选"
 
-#### <2> scroll_channel_right
+#### scroll_channel_right
 
 向右滑动顶部频道
 
     scroll_channel_right
 
-#### <3> scroll_channel_left
+#### scroll_channel_left
 
 向左滑动顶部频道
 
     scroll_channel_left
-### 3-2) 点播
-#### 点播底页：
-##### check_text_view_line
-检查text view 行数
 
-		check_text_view_line "some_view_id" "line_count"
+
 ### 4) 直播
 
 ### 5) 订阅
