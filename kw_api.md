@@ -54,7 +54,11 @@
   根据Id获取text
 
     get_view  "some_view_id" as $some_view_text
+#### sleep
 
+  等待一段时间，时间单位毫秒
+
+    sleep  "1000"
 ## 2.断言关键字
 
 ## 3.视频业务关键字
@@ -71,7 +75,7 @@
     check_current_page “page_name”    
     注：player_type:we_media or video_player or topic_player or live or pic_player or local_player
 
- #### <3> set_video_state 
+ #### <3> set_video_state  
 设置播放页视频状态
 
 		set_video_state "player_type" "state"
@@ -85,7 +89,13 @@
 		注：index 默认为0
 ####<5> check_video_state 
 检测视频状态
+
 		check_video_state "player_type", "state"
+####<6> get_view_child_count
+获取view子节点数量
+
+		get_view_child_count "some_view_id"  as child_count
+
 
 
 
@@ -109,7 +119,7 @@
 
     back_reopen / back_reopen 2
 
-### 3) 首页
+### 3-1) 首页
 
 #### <1> switch_channel
 
@@ -128,8 +138,22 @@
 向左滑动顶部频道
 
     scroll_channel_left
+### 3-2) 点播
+#### 点播底页：
+##### check_text_view_line
+检查text view 行数
+
+		check_text_view_line "some_view_id" "line_count"
 ### 4) 直播
 
 ### 5) 订阅
 
 ### 6) 我的
+#### login_in
+登录
+
+		login_in "account" "password"
+#### exit_login
+退出
+
+		exit_login
