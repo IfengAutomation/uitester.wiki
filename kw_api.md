@@ -47,6 +47,13 @@
 
     get_view  "some_view_id" as $some_view_text
 
+
+#### sleep
+
+  等待一段时间，时间单位毫秒
+
+    sleep  "1000"
+## 2.断言关键字
 #### check_relation
 检查数据之间的关系 
 
@@ -59,13 +66,6 @@
 检查view存在
 
 		check_view_not_none "some_view_id"   
-#### sleep
-
-  等待一段时间，时间单位毫秒
-
-    sleep  "1000"
-## 2.断言关键字
-
 ## 3.视频业务关键字
 
 ### 1) 通用
