@@ -90,7 +90,7 @@
 ####<4> get_current_progress
 获取视频播放进度
 
-		get_current_progress "player_type" "index"
+		get_current_progress "player_type" "index" as progress
 		注：index 默认为0
 ####<5> check_video_state 
 检测视频状态
