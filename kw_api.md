@@ -25,10 +25,17 @@
 
     click_id "some_view_id"
 
-
 #### click_text
 
+  点击指定文本
+
+    click_text "some_text"
+
 #### click_view
+
+  点击指定view
+
+    click_view $some_view
 
 ## 2.断言关键字
 
