@@ -55,7 +55,7 @@
 
   等待一段时间，时间单位毫秒
 
-    sleep  "1000"
+    sleep  "milliseconds"
 ## 2.断言关键字
 #### check_relation
 检查数据之间的关系 
