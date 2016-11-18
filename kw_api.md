@@ -50,6 +50,23 @@
     switch_tab "我的"
 
 ### 2) 启动页
+#### <1> scroll_into_main    
+
+滑动欢迎页，进入首页    
+
+    scroll_into_main
+    
+#### <2> scroll_click_into_main  
+
+滑动欢迎页， 点击进入首页 
+
+    scroll_click_into_main
+      
+#### <3> back_reopen 
+
+将程序置于后台，等待指定时间后再重新打开（无参时为默认不等待）
+
+    back_reopen / back_reopen 2
 
 ### 3) 首页
 
@@ -59,6 +76,17 @@
 
     switch_channel "精选"
 
+#### <2> scroll_channel_right
+
+向右滑动顶部频道
+
+    scroll_channel_right
+
+#### <3> scroll_channel_left
+
+向左滑动顶部频道
+
+    scroll_channel_left
 ### 4) 直播
 
 ### 5) 订阅
