@@ -12,15 +12,7 @@
 >     2) 断言
 
 >      check >/>=/</<=/==/!=/false/true/none/not none
-#### check_relation
-检查数据之间的关系 ：
-		check_relation "arg1", "agr2", "relation"
-#### check_view_none 
-检查view不存在 ： 
-		check_view_none "some_view_id"
-#### check_view_not_none 
-检查view存在 ：
-		check_view_not_none "some_view_id"   
+
 >     3) 视频业务
 
 -----
@@ -59,6 +51,15 @@
   等待一段时间，时间单位毫秒
 
     sleep  "1000"
+#### check_relation
+检查数据之间的关系 ：
+		check_relation "arg1", "agr2", "relation"
+#### check_view_none 
+检查view不存在 ： 
+		check_view_none "some_view_id"
+#### check_view_not_none 
+检查view存在 ：
+		check_view_not_none "some_view_id"   
 ## 2.断言关键字
 
 ## 3.视频业务关键字
