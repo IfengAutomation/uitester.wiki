@@ -20,7 +20,7 @@
 		check_view_none "some_view_id"
 #### check_view_not_none 
 检查view存在 ：
-		check_view_not_none "some_view_id"
+		check_view_not_none "some_view_id"   
 >     3) 视频业务
 
 -----
