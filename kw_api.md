@@ -73,33 +73,33 @@
 
 ### 1) 通用
 
-#### <1> switch_tab
+####switch_tab
 切换底部Tab
 
     switch_tab "我的"  
-#### <2> check_current_page
+####check_current_page
 检查当前页为page_name   
 
     check_current_page “page_name”    
     注：player_type:自媒体、点播底页、专栏播放底页 、直播底页、大图频道、缓存播放页   
 
-#### <3> set_video_state  
+####set_video_state  
 设置播放页视频状态
 
 		set_video_state  "state" "index" 或set_video_state  "state"   
 		注：设置播放页视频状态（点播底页、专栏播放底页、大图横屏、缓存播放）
 		 state: play or pause 
 		 index 默认为0
-####<4> get_current_progress
+####get_current_progress
 获取视频播放进度
 
 		get_current_progress  "index" as progress 或 get_current_progress as progress  
 		注：index 默认为0
-####<5> check_video_state 
+####check_video_state 
 检测视频状态
 
 		check_video_state  "state"
-####<6> get_view_child_count
+#### get_view_child_count
 获取view子节点数量
 
 		get_view_child_count "some_view_id"  as child_count
@@ -109,19 +109,19 @@
 
 
 ### 2) 启动页
-#### <1> scroll_into_main    
+#### scroll_into_main    
 
 滑动欢迎页，进入首页    
 
     scroll_into_main
     
-#### <2> scroll_click_into_main  
+####scroll_click_into_main  
 
 滑动欢迎页， 点击进入首页 
 
     scroll_click_into_main
       
-#### <3> back_reopen 
+####back_reopen 
 
 将程序置于后台，等待指定时间后再重新打开（无参时为默认不等待）
 
