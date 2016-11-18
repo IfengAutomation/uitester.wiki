@@ -89,8 +89,8 @@
 ####set_video_state  
 设置播放页视频状态
 
-		set_video_state  "state" "index" 或set_video_state  "state"   
-		注：设置播放页视频状态（点播底页、专栏播放底页、大图频道、大图横屏、直播底页、缓存播放）
+		set_video_state2016-11-18 17:09:06 星期五  "state" "index" 或set_video_state  "state"   
+		注：
 		 state: play or pause 
 		 index 默认为0
 ####get_current_progress
