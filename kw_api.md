@@ -12,7 +12,15 @@
 >     2) 断言
 
 >      check >/>=/</<=/==/!=/false/true/none/not none
-
+#### click_id
+检查数据之间的关系 ：
+		check_relation "arg1", "agr2", "relation"
+#### click_view_none 
+检查view不存在 ：
+		click_view_none "some_view_id"
+#### click_view_not_none 
+检查view存在 ：
+		click_view_not_none "some_view_id"
 >     3) 视频业务
 
 -----
@@ -36,6 +44,16 @@
   点击指定view
 
     click_view $some_view
+#### get_view
+
+  根据Id获取指定view
+
+    get_view  "some_view_id" as $some_view
+#### get_text
+
+  根据Id获取text
+
+    get_view  "some_view_id" as $some_view_text
 
 ## 2.断言关键字
 
@@ -44,7 +62,6 @@
 ### 1) 通用
 
 #### <1> switch_tab
-
 切换底部Tab
 
     switch_tab "我的"  
@@ -54,15 +71,24 @@
     check_current_page “page_name”    
     注：player_type:we_media or video_player or topic_player or live or pic_player or local_player
 
- #### <3> set_video_state "player_type" "state"
+ #### <3> set_video_state 
 设置播放页视频状态
 
-  注：设置播放页视频状态（点播底页、专栏播放底页、大图横屏、缓存播放）
-  player_type: video_player or topic_player or live or pic_player or local_player
+		set_video_state "player_type" "state"
+		注：设置播放页视频状态（点播底页、专栏播放底页、大图横屏、缓存播放）
+		player_type: video_player or topic_player or live or pic_player or local_player
            state: play or pause
+####<4> get_current_progress
+获取视频播放进度
 
-get_current_progress "player_type" "index"
-注：index 默认为0
+		get_current_progress "player_type" "index"
+		注：index 默认为0
+####<5> check_video_state 
+检测视频状态
+		check_video_state "player_type", "state"
+
+
+
 
 ### 2) 启动页
 #### <1> scroll_into_main    
