@@ -1,9 +1,35 @@
-| keyword |arguments|description|proxy api|
-| ------- | :--------: | -------------- | ------- |
-|LaunchApp|String package name|Start the mobile application.|StartMainActivity|
-|FinishApp|null|Close the mobile application.|FinishActivity|
-|GetView|String id|Returns a View matching the specified resource id.|GetView|
-|ClickOnText|String text|Clicks a View or WebElement displaying the specified text. |ClickOnText|
-|EnterText|String varName,String text|Enters text in the specified EditText.|EnterText|
-|WaitForText|String text|Waits for the specified text to appear. Default timeout is 20 seconds.|WaitForText|
-|ClickOnView|String view|Clicks a View or WebElement.|ClickOnView|
+
+>1. 关键字应该是描述一个业务或者业务的一个步骤的函数
+>2. 统一断言关键字
+>   > < = != false true
+>3. 关键字命名
+>4. 关键字列表
+
+>     1) 基础操作
+
+>      click id/text/view
+
+>     2) 断言
+
+>      check >/>=/</<=/==/!=/false/true/none/not none
+
+>     3) 视频业务
+
+-----
+
+### 1.基础操作关键字
+
+#### click_id
+
+  点击指定id的view
+
+    click_id "some_view_id"
+
+
+#### click_text
+
+#### click_view
+
+### 2.断言关键字
+
+### 3.视频业务关键字
