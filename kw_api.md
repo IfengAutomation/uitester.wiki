@@ -53,6 +53,12 @@
 
 ### 3) 首页
 
+#### <1> switch_channel
+
+切换频道
+
+    switch_channel "精选"
+
 ### 4) 直播
 
 ### 5) 订阅
