@@ -12,15 +12,15 @@
 >     2) 断言
 
 >      check >/>=/</<=/==/!=/false/true/none/not none
-#### click_id
+#### check_relation
 检查数据之间的关系 ：
 		check_relation "arg1", "agr2", "relation"
-#### click_view_none 
+#### check_view_none 
 检查view不存在 ：
-		click_view_none "some_view_id"
-#### click_view_not_none 
+		check_view_none "some_view_id"
+#### check_view_not_none 
 检查view存在 ：
-		click_view_not_none "some_view_id"
+		check_view_not_none "some_view_id"
 >     3) 视频业务
 
 -----
