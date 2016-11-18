@@ -23,7 +23,7 @@
 
   点击指定id的view
 
-    click_id "some_view_id" “index”   
+    click_id "some_view_id" “index”或click_id "some_view_id"
     注：“index”   不写默认为“0”   
 #### click_text
 
@@ -81,8 +81,11 @@
 检查当前页为page_name   
 
     check_current_page “page_name”    
-    注：player_type:自媒体、点播底页、专栏播放底页 、直播底页、大图频道、缓存播放页   
+    注：page_name:自媒体、点播底页、专栏播放底页 、直播底页、大图频道、缓存播放页   
+####check_video_state 
+检测视频状态
 
+		check_video_state  "state"
 ####set_video_state  
 设置播放页视频状态
 
@@ -95,10 +98,7 @@
 
 		get_current_progress  "index" as progress 或 get_current_progress as progress  
 		注：index 默认为0
-####check_video_state 
-检测视频状态
 
-		check_video_state  "state"
 #### get_view_child_count
 获取view子节点数量
 
