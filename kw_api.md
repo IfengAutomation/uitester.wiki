@@ -23,7 +23,8 @@
 
   点击指定id的view
 
-    click_id "some_view_id"
+    click_id "some_view_id" “index”      
+   注：“index”   不写默认为“0”
 
 #### click_text
 
@@ -48,6 +49,18 @@
 切换底部Tab
 
     switch_tab "我的"
+
+检查当前页为page_name
+   check_current_page “page_name”
+   注：player_type:we_media or video_player or topic_player or live or pic_player or local_player
+
+ set_video_state "player_type" "state"
+  注：设置播放页视频状态（点播底页、专栏播放底页、大图横屏、缓存播放）
+  player_type: video_player or topic_player or live or pic_player or local_player
+           state: play or pause
+
+get_current_progress "player_type" "index"
+注：index 默认为0
 
 ### 2) 启动页
 #### <1> scroll_into_main    
