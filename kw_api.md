@@ -113,7 +113,10 @@
 
 		get_view_child_count "some_view_id"  as child_count
 
+#### get_group_child_count
+获取viewGroup child 数量
 
+		get_group_child_count $obj  
 
 
 
