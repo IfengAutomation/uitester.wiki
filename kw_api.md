@@ -116,7 +116,7 @@
 #### get_group_child_count
 获取viewGroup child 数量
 
-		get_group_child_count $obj  
+		get_group_child_count $obj  as child_count
 
 
 
