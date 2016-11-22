@@ -56,6 +56,73 @@
   等待一段时间，时间单位毫秒
 
     sleep  "milliseconds"
+
+#### get_list_view
+根据id获取ListView
+
+    get_list_view "view_id"
+    注: version 1
+
+#### get_list_item
+获取指定ListView中指定index的item
+
+    get_list_item $list_view 1
+    注：version 1
+    
+#### get_list_count
+获取指定ListView中子项的个数
+
+    get_list_count $list_view
+    注：version 1
+
+#### load_more
+上拉加载（一次上拉范围为屏幕中指定list_view的高度）
+
+    load_more $list_view
+    注：version 1
+    
+#### refresh_content
+下拉刷新指定ListView
+
+    refresh_content $list_view
+    注：version 1
+    
+#### find_view_by_id
+通过id和父级view获得指定view
+
+    find_view_by_id $parent_view "view_id"
+    注：version 1
+  
+#### click_on_text
+点击对应文本
+
+    click_on_text "text"
+    注：version 1
+
+#### click_on_view
+点击对应view
+
+    click_on_view
+    注：version 1
+    
+#### wait_for_text
+等待页面上的指定文字出现（20s后等不到超时）
+
+    wait_for_text "text"
+    注：version 1
+  
+#### enter_text
+在指定View中输入指定文字
+
+    enter_text
+    注：version 1
+
+#### launch_app
+启动指定app
+
+    launch_app "package_name"
+    注：version 1
+
 ## 2.断言关键字
 #### check_relation
 检查数据之间的关系 
