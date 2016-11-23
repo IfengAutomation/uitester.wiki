@@ -123,6 +123,11 @@
     launch_app "package_name"
     注：version 1
 
+#### finish_app
+关闭活动的app
+
+    finish_app
+
 ## 2.断言关键字
 #### assert_false
 Check that the expression is false.
