@@ -124,18 +124,55 @@
     注：version 1
 
 ## 2.断言关键字
-#### check_relation
-检查数据之间的关系 
+#### assert_false
+Check that the expression is false.
 
-		check_relation "arg1", "agr2", "relation"
-#### check_view_none 
-检查view不存在
+    assert_false expr
 
-		check_view_none "some_view_id"
-#### check_view_not_none 
-检查view存在
+#### assert_true
+Check that the expression is true.
 
-		check_view_not_none "some_view_id"   
+    assert_true expr
+
+#### assert_equal
+Fail if the two objects are unequal as determined by the '=='
+
+    assert_equal first second
+
+#### assert_not_equal
+Fail if the two objects are equal as determined by the '!=' operator.
+
+    assert_not_equal first second
+
+#### assert_less
+Check a < b
+
+    assert_less a b
+
+#### assert_less_equal
+Check a <= b
+    
+    assert_less_equal a b
+
+#### assert_greater
+Check a > b
+
+    assert_greater a b
+
+#### assert_greater_equal
+Check a >= b
+    
+    assert_greater_equal a b
+
+#### assert_is_none
+Check obj is None
+    
+    assert_is_none obj
+
+#### assert_is_not_none
+Check obj is not None
+        
+    assert_is_not_none obj 
 ## 3.视频业务关键字
 
 ### 1) 通用
@@ -143,7 +180,7 @@
 ####import
 引入关键字包
 
-		import ifeng_video
+    import ifeng_video
 ####start_video
 启动
 
