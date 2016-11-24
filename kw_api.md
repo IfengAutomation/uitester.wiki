@@ -128,6 +128,16 @@
 
     finish_app
 
+#### scroll_to_right
+右滑屏幕
+
+    scroll_to_right
+    
+#### scroll_to_left
+左滑屏幕
+
+    scroll_to_left
+
 ## 2.断言关键字
 #### assert_false
 Check that the expression is false.
