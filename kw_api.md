@@ -138,6 +138,11 @@
 
     scroll_to_left
 
+#### get_text_from_parent
+获取父级view下的指定文本,返回TextView
+
+    get_text_from_parent
+
 ## 2.断言关键字
 #### assert_false
 Check that the expression is false.
