@@ -141,7 +141,8 @@
 #### get_text_from_parent
 获取父级view下的指定文本,返回TextView
 
-    get_text_from_parent
+    get_text_from_parent parent_view text 1
+    注：index不输入时，默认为0
 
 ## 2.断言关键字
 #### assert_false
