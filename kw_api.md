@@ -339,7 +339,30 @@ Check obj is not None
 
 	get_soft_input_state $edit_view as input_state
 
+#### assert_string_empty
+确定字符串为空及‘’
 
+	assert_string_empty $comment_count
+
+#### assert_view_is_show
+确定view是展示状态
+
+	assert_view_is_show $control_seekBar
+
+#### assert_view_not_show
+确定view 是隐藏状态
+
+	assert_view_not_show $control_seekBar
+
+#### set_screen_portrait
+转到竖屏
+
+	set_screen_portrait
+
+#### set_screen_landscape
+转到横屏
+
+	set_screen_landscape
 
 ### 2) 启动页
 #### scroll_into_main    
