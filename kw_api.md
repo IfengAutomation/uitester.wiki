@@ -334,6 +334,11 @@ Check obj is not None
 
 		get_group_child_count $obj  as child_count
 
+#### get_soft_input_state
+通过edit_view获取软键盘状态
+
+		get_soft_input_state $edit_view as input_state
+
 
 
 ### 2) 启动页
