@@ -380,6 +380,12 @@ Check obj is not None
 		get_current_progress  "index" as progress 或 get_current_progress as progress  
 		注：index 默认为0
 
+####drag_progress_bar
+拖拽进度条
+
+		drag_progress_bar $control_seekBar 60 80 10
+		注：分10次拖拽，从60% 拖拽到80%（拖拽次数要大于等于10 才能看出拖拽效果），
+
 ### 2) 启动页
 #### scroll_into_main    
 
