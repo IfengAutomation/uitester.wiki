@@ -269,6 +269,11 @@ get_displayed_views id_string
 
 	set_screen_portrait
 
+#### set_screen_landscape
+转到横屏
+
+	set_screen_landscape
+
 #### go_back
 返回
 
@@ -284,10 +289,7 @@ get_displayed_views id_string
 
 	clear_edit_text $send_comment_edit
 
-#### set_screen_landscape
-转到横屏
 
-	set_screen_landscape
 
 ## 2.断言关键字
 #### assert_false
