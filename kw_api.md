@@ -144,6 +144,16 @@
     get_text_from_parent parent_view text 1
     注：index不输入时，默认为0
 
+#### get_current_package_name
+获取当前应用的包名，返回包名
+
+    get_current_package_name
+    
+#### press_home_button
+点击home键
+
+    press_home_button
+
 ## 2.断言关键字
 #### assert_false
 Check that the expression is false.
