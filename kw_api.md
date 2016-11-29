@@ -218,6 +218,10 @@ Scroll list one screen by one. Not scroll line by line
 ```
 wait_text_in_list $listview text
 ```
+#### wait_for_view
+```
+wait_for_view "com.ifeng.newvideo.videoplayer.widget.skin.VideoSkin" as video_skin
+```
 
 #### get_displayed_views
 
