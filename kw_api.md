@@ -234,6 +234,60 @@ get views in window rect by view id str
 get_displayed_views id_string
 ```
 
+#### get_view_child_count
+获取view子节点数量
+
+		get_view_child_count "some_view_id"  as child_count
+
+#### get_group_child_count
+获取viewGroup child 数量
+
+	get_group_child_count $obj  as child_count
+
+#### get_soft_input_state
+通过edit_view获取软键盘状态
+
+	get_soft_input_state $edit_view as input_state
+
+#### assert_string_empty
+确定字符串为空及‘’
+
+	assert_string_empty $comment_count
+
+#### assert_view_is_show
+确定view是展示状态
+
+	assert_view_is_show $control_seekBar
+
+#### assert_view_not_show
+确定view 是隐藏状态
+
+	assert_view_not_show $control_seekBar
+
+#### set_screen_portrait
+转到竖屏
+
+	set_screen_portrait
+
+#### go_back
+返回
+
+	go_back
+
+#### set_edit_text
+设置 edit 内容
+
+	set_edit_text $send_comment_edit "文明上网，遵守文明上网-1"
+
+#### clear_edit_text
+清除 edit 内容
+
+	clear_edit_text $send_comment_edit
+
+#### set_screen_landscape
+转到横屏
+
+	set_screen_landscape
 
 ## 2.断言关键字
 #### assert_false
@@ -323,61 +377,6 @@ Check obj is not None
 
 		get_current_progress  "index" as progress 或 get_current_progress as progress  
 		注：index 默认为0
-
-#### get_view_child_count
-获取view子节点数量
-
-		get_view_child_count "some_view_id"  as child_count
-
-#### get_group_child_count
-获取viewGroup child 数量
-
-	get_group_child_count $obj  as child_count
-
-#### get_soft_input_state
-通过edit_view获取软键盘状态
-
-	get_soft_input_state $edit_view as input_state
-
-#### assert_string_empty
-确定字符串为空及‘’
-
-	assert_string_empty $comment_count
-
-#### assert_view_is_show
-确定view是展示状态
-
-	assert_view_is_show $control_seekBar
-
-#### assert_view_not_show
-确定view 是隐藏状态
-
-	assert_view_not_show $control_seekBar
-
-#### set_screen_portrait
-转到竖屏
-
-	set_screen_portrait
-
-#### go_back
-返回
-
-	go_back
-
-#### set_edit_text
-设置 edit 内容
-
-	set_edit_text $send_comment_edit "文明上网，遵守文明上网-1"
-
-#### clear_edit_text
-清除 edit 内容
-
-	clear_edit_text $send_comment_edit
-
-#### set_screen_landscape
-转到横屏
-
-	set_screen_landscape
 
 ### 2) 启动页
 #### scroll_into_main    
