@@ -359,6 +359,21 @@ Check obj is not None
 
 	set_screen_portrait
 
+#### go_back
+返回
+
+	go_back
+
+#### set_edit_text
+设置 edit 内容
+
+	set_edit_text $send_comment_edit "文明上网，遵守文明上网-1"
+
+#### clear_edit_text
+清除 edit 内容
+
+	clear_edit_text $send_comment_edit
+
 #### set_screen_landscape
 转到横屏
 
