@@ -46,10 +46,10 @@
   根据Id获取text
 
     get_view_text "some_view_id" as $some_view_text
-##### get_textview_line_count
+##### get_text_view_line_count
 检查textview 行数
 
-		get_textview_line_count "some_view_id" as  line_count
+		get_text_view_line_count "some_view_id" as  line_count
 
 #### sleep
 
