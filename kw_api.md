@@ -250,7 +250,7 @@ get_displayed_views id_string
 	get_soft_input_state $edit_view as input_state
 
 #### assert_string_empty
-确定字符串为空及‘’
+确定字符串为空即‘’
 
 	assert_string_empty $comment_count
 
