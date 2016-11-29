@@ -154,6 +154,81 @@
 
     press_home_button
 
+
+
+#### scroll_up
+
+Scrolls up the screen.
+
+returns True if more scrolling can be performed and False if it is at the top of the screen
+
+    scroll_up
+
+#### scroll_down
+
+Scrolls down the screen.
+
+return True if more scrolling can be performed and False if it is at the end of the screen
+
+    scroll_down
+
+#### scroll_to_top
+
+Scrolls to the top of the screen.
+
+    scroll_to_top
+
+#### scroll_to_bottom
+
+Scrolls to the bottom of the screen.
+
+    scroll_to_bottom
+    
+#### scroll_list_to_top
+
+Scrolls to the top of the specified AbsListView.
+
+* param list_view: the AbsListView to scroll
+
+* return: True if more scrolling can be performed
+
+```
+    scroll_list_to_top $listview
+```
+
+#### scroll_list_to_bottom
+
+Scrolls to the bottom of the specified AbsListView.
+
+* param list_view: the AbsListView to scroll
+
+* return: True if more scrolling can be performed
+
+```
+scroll_list_to_bottom $listview
+```
+
+#### wait_text_in_list
+
+Scroll list one screen by one. Not scroll line by line
+* param list_view:
+* param text:
+* return: True if found the text
+
+
+    wait_text_in_list $listview text
+
+#### get_displayed_views
+
+get views in window rect by view id str
+* param res_id:
+* return:
+
+```
+get_displayed_views id_string
+```
+
+
 ## 2.断言关键字
 #### assert_false
 Check that the expression is false.
