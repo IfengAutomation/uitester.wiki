@@ -332,12 +332,12 @@ Check obj is not None
 #### get_group_child_count
 获取viewGroup child 数量
 
-		get_group_child_count $obj  as child_count
+	get_group_child_count $obj  as child_count
 
 #### get_soft_input_state
 通过edit_view获取软键盘状态
 
-		get_soft_input_state $edit_view as input_state
+	get_soft_input_state $edit_view as input_state
 
 
 
