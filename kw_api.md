@@ -193,7 +193,7 @@ Scrolls to the top of the specified AbsListView.
 * return: True if more scrolling can be performed
 
 ```
-    scroll_list_to_top $listview
+scroll_list_to_top $listview
 ```
 
 #### scroll_list_to_bottom
@@ -215,8 +215,9 @@ Scroll list one screen by one. Not scroll line by line
 * param text:
 * return: True if found the text
 
-
-    wait_text_in_list $listview text
+```
+wait_text_in_list $listview text
+```
 
 #### get_displayed_views
 
