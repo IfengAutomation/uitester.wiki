@@ -289,7 +289,15 @@ get_displayed_views id_string
 
 	clear_edit_text $send_comment_edit
 
+#### get_web_url
+获取当前web页面的url
 
+	get_web_url as web_url
+
+#### assert_contain_text
+确定 src_text包含desc_text
+
+	assert_contain_text $web_url "https://open.weibo.cn"
 
 ## 2.断言关键字
 #### assert_false
