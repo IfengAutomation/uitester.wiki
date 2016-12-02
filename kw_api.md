@@ -299,6 +299,16 @@ get_displayed_views id_string
 
 	assert_contain_text $web_url "https://open.weibo.cn"
 
+#### scroll_view_to_left
+向左滑动指定view
+
+    scroll_view_to_left view
+    
+#### scroll_view_to_right
+向右滑动指定view
+
+    scroll_view_to_right view
+
 ## 2.断言关键字
 #### assert_false
 Check that the expression is false.
