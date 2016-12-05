@@ -309,6 +309,11 @@ get_displayed_views id_string
 
     scroll_view_to_right view
 
+#### assert_view_is_focused
+验证指定view的isFocused属性是否为True
+
+    assert_view_is_focused view
+
 ## 2.断言关键字
 #### assert_false
 Check that the expression is false.
