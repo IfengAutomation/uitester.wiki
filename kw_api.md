@@ -314,6 +314,16 @@ get_displayed_views id_string
 
     assert_view_is_focused view
 
+#### assert_view_is_enabled
+验证指定view的isEnabled属性是否为True
+
+    assert_view_is_enabled view
+
+#### assert_view_is_not_enabled
+验证指定view的isEnabled属性是否为False
+
+    assert_view_is_not_enabled view
+
 ## 2.断言关键字
 #### assert_false
 Check that the expression is false.
