@@ -2,8 +2,8 @@
 
 ### 1.用例管理
 
-* [tag](https://github.com/IfengAutomation/uitester/wiki/Tag)
-*  [case](https://github.com/IfengAutomation/uitester/wiki/Case)
+* [tag](Tag)
+*  [case](Case)
 * [search](https://github.com/IfengAutomation/uitester/wiki/Case-Search)
 * [import/export data](https://github.com/IfengAutomation/uitester/wiki/case_usage_scenarios)
 
