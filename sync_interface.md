@@ -40,25 +40,25 @@
         {
             "id":1,
             "last_var":"2016-2-25 11:11:00",
-            "operation":"update"
-            "case":{}
+            "operation":"update",
+            "case": {}
         },
         {
             "id":2,
             "last_var":"2016-2-25 11:11:00",
-            "operation":"none"
-            "case":{}
+            "operation":"none",
+            "case":null
         },
         {
             "id":3,
             "last_var":"2016-2-25 11:11:00",
-            "operation":"delete"
-            "case":{}
+            "operation":"delete",
+            "case":null
         },
         {
             "id":0,
             "last_var":"",
-            "operation":"new"
+            "operation":"new",
             "case":{}
         }
     ]
