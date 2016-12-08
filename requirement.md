@@ -3,25 +3,25 @@
 ### 1.用例管理
 
 * [tag](Tag)
-*  [case](Case)
-* [search](https://github.com/IfengAutomation/uitester/wiki/Case-Search)
-* [import/export data](https://github.com/IfengAutomation/uitester/wiki/case_usage_scenarios)
+* [case](Case)
+* [search](Case-Search)
+* [import/export data](case_usage_scenarios)
 
 ### 2.用例编辑
 
-* [add case](https://github.com/IfengAutomation/uitester/wiki/Add-Case)
-* [edit case](https://github.com/IfengAutomation/uitester/wiki/Edit-Case)
-* [tag](https://github.com/IfengAutomation/uitester/wiki/Add-Tag-To-Case)
-* [edit data](https://github.com/IfengAutomation/uitester/wiki/Edit-Data)
-* [debug run](https://github.com/IfengAutomation/uitester/wiki/Debug-Run)
+* [add case](Add-Case)
+* [edit case](Edit-Case)
+* [tag](Add-Tag-To-Case)
+* [edit data](Edit-Data)
+* [debug run](Debug-Run)
 
 ### 3.执行测试
 
-* [run](https://github.com/IfengAutomation/uitester/wiki/Case-Run)
+* [run](Case-Run)
 
 ### 4.报告管理
 
 ### 5.配置
 
 ### 6.接口
-* [Sync](https://github.com/IfengAutomation/uitester/wiki/sync_interface)
+* [Sync](sync_interface)
