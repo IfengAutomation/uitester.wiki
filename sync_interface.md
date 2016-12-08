@@ -34,7 +34,7 @@
 
 **请求数据例子:**
 
-```
+```json
 {
     "ver_list":[
         {
@@ -77,7 +77,7 @@ update_list||服务器向下同步数据列表|
 
 **服务器返回数据例子:**
 
-```
+```json
 {
     "confliction":false,
     "update_list":[
