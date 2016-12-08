@@ -24,4 +24,4 @@
 ### 5.配置
 
 ### 6.接口
-* [Sync]
+* [Sync](https://github.com/IfengAutomation/uitester/wiki/sync_interface)
