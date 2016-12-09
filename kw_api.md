@@ -324,6 +324,16 @@ get_displayed_views id_string
 
     assert_view_is_not_enabled view
 
+#### get_child_view
+根据parent_view获取第index位置的child_view
+
+    get_child_view $title_right_container 1 as video_audio
+
+#### perform_click_view
+发送view的点击信号，相当于点击view
+
+    perform_click_view $video_audio
+
 ## 2.断言关键字
 #### assert_false
 Check that the expression is false.
