@@ -409,25 +409,25 @@ Check obj is not None
 ####check_video_state 
 检测视频状态
 
-		check_video_state  "state"
+	check_video_state  "state"
 ####set_video_state  
 设置播放页视频状态
 
-		set_video_state "state" "index" 或set_video_state  "state"   
-		注：
-		 state: play or pause 
-		 index 默认为0
+	set_video_state "state" "index" 或set_video_state  "state"   
+	注：
+	state: play or pause 
+	index 默认为0
 ####get_current_progress
 获取视频播放进度
 
-		get_current_progress  "index" as progress 或 get_current_progress as progress  
-		注：index 默认为0
+	get_current_progress  "index" as progress 或 get_current_progress as progress  
+	注：index 默认为0
 
 ####drag_progress_bar
 拖拽进度条
 
-		drag_progress_bar $control_seekBar 60 80 10
-		注：分10次拖拽，从60% 拖拽到80%（拖拽次数要大于等于10 才能看出拖拽效果），
+	drag_progress_bar $control_seekBar 60 80 10
+	注：分10次拖拽，从60% 拖拽到80%（拖拽次数要大于等于10 才能看出拖拽效果），
 
 ### 2) 启动页
 #### scroll_into_main    
