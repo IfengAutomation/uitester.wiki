@@ -429,6 +429,12 @@ Check obj is not None
 	drag_progress_bar $control_seekBar 60 80 10
 	注：分10次拖拽，从60% 拖拽到80%（拖拽次数要大于等于10 才能看出拖拽效果），
 
+####check_player_type
+检查当前播放器类型
+
+	check_player_type "audio"
+	注：检查当前播放器为音频播放；为视频播放为：check_player_type "video"
+
 ### 2) 启动页
 #### scroll_into_main    
 
